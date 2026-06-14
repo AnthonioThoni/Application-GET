@@ -1,0 +1,6 @@
+{
+  "name": "ESPA Telecom",
+  "description": "Application de gestion pour l'association d'élèves de la filière Télécommunication de l'ESPA. Agenda, sport, conférences, professeurs et emplois du temps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
